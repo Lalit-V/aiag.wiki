@@ -16,4 +16,4 @@ These reasons are compelling and demonstrate the vast potential of collaborative
 
 [Read through further to understand the power of AI Agents in action](https://github.com/Lalit-V/aiag/wiki/AI-Agents)
 
-_**[Interesting in the agent code? Here is my Google Colab notebook link!](https://github.com/Lalit-V/aiag/blob/main/aiagents.ipynb)**_
+_**Interesting in the agent code? [Checkout my Google Colab notebook!](https://github.com/Lalit-V/aiag/blob/main/aiagents.ipynb)**_

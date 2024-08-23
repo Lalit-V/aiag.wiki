@@ -1,4 +1,3 @@
-
 ![BrandLogo](https://github.com/user-attachments/assets/8bd4ce03-5d50-478b-b8e3-d078b4dbc9b9)  
 # **_Silicoinformatics_** Presents the Power of AI Agents Collaboratively Working for You!
 ### Expert <u>_Senior Research Assistant_</u> and <u>_Executive Technical Writer_</u> Team Welcomes You!
@@ -177,28 +176,29 @@ _**Thought**_ I will now analyze the observations and identify major trends, bre
 > Entering new CrewAgentExecutor chain...
 _**Thought**_ To develop an insightful executive report, I need to gather information on the latest advancements in AI Agent technology and their potential impact on the healthcare industry. I will delegate specific tasks to my coworker to ensure a comprehensive overview.
 
-_**Action**_ Delegate work to coworker
+_**Action**_ -> -> -> _**Delegate work to coworker**_
 _**Action Input**_ {
   "task": "Provide an overview of the latest advancements in AI Agent technology, including GPT-4o and Project Astra, and their potential benefits to the healthcare industry.",
   "context": "## Latest Advancements and Trends in AI Agent Technology:\n- AI agents are no longer just digital assistants but catalysts for transformative change across industries.\n- The advancements in AI agents, including GPT-4o and Project Astra, represent a significant leap forward in terms of speed and capabilities.\n- AI agents are revolutionizing scientific research and technology, with potential applications in various fields such as life sciences, banking, and high tech.\n\n## Breakthroughs:\n- The emergence of AI agents blurs the line between humans and machines, indicating a significant technological shift.\n- The future of AI agents, particularly in content generation, promises groundbreaking advancements.\n\n## Potential Economic Impacts on the Healthcare Industry:\n- Elaborate on the economic impacts of AI in the healthcare sector, including drug discovery and venture capital investments.",
-  "coworker": "Sr. Research Assistant"
+  _**"coworker": "Sr. Research Assistant"**_
 }
 
 ## Observation
 
 > Entering new CrewAgentExecutor chain...
-_**Thought**_ To provide an overview of the latest advancements in AI Agent technology and their benefits to the healthcare industry, I need to search for and analyze information on GPT-4o and Project Astra, as well as understand their potential economic impacts on healthcare.
+_**Thought**_ To provide an overview of the latest advancements in AI Agent technology and their benefits to the healthcare industry, I need to search for and analyze information on GPT-4o and Project Astra, as well as understand their potential economic impacts on healthcare.  
 
-_**Action**_ Search the internet
+_**Action**_ Search the internet  
 
-_**Action Input**_ {'search_query': 'Latest advancements in GPT-4o and Project Astra'}
+_**Action Input**_ {'search_query': 'Latest advancements in GPT-4o and Project Astra'}  
 
 ## Observation 
 
 ### Search results:
-_**Title:**_  Project Astra Vs GPT-4o: Explained! - PlayHT  
-_**Link:**_ https://play.ht/blog/project-astra-vs-gpt-4o/  
-_**Snippet:**_ Let's talk about Project Astra vs ChatGPT-4o. The TLDR; version. While both are mileposts in artificial intelligence advancements, and they have ...
+
+> _**Title:**_ Project Astra Vs GPT-4o: Explained! - PlayHT  
+> _**Link:**_ https://play.ht/blog/project-astra-vs-gpt-4o/  
+> _**Snippet:**_ Let's talk about Project Astra vs ChatGPT-4o. The TLDR; version. While both are mileposts in artificial intelligence advancements, and they have ...  
 ---
 > Title: Next-Gen AI: GPT-4o and Astra Shape Tomorrow - Launch Consulting
 > Link: https://www.launchconsulting.com/posts/next-gen-ai-gpt-4o-and-astra-shape-tomorrow
@@ -246,11 +246,11 @@ _**Action Input**_ {'search_query': 'benefits of AI agents in the healthcare ind
 
 ## Observation 
 
-### Search results:
+### Search results: 
 
-_**Title:**_ AI healthcare benefits | IBM  
-_**Link:**_ https://www.ibm.com/think/insights/ai-healthcare-benefits  
-_**Snippet:**_ AI is used in healthcare for everything from answering patient questions to assisting with surgeries and developing new pharmaceuticals.
+> _**Title:**_ AI healthcare benefits (IBM)  
+> _**Link:**_ https://www.ibm.com/think/insights/ai-healthcare-benefits  
+> _**Snippet:**_ AI is used in healthcare for everything from answering patient questions to assisting with surgeries and developing new pharmaceuticals.  
 ---
 > Title: AI Agents in Healthcare: Enhancing Medical Services - SoluLab
 > Link: https://www.solulab.com/ai-agents-in-healthcare/

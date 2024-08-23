@@ -1,7 +1,7 @@
 
 ![BrandLogo](https://github.com/user-attachments/assets/8bd4ce03-5d50-478b-b8e3-d078b4dbc9b9)
 <br>
-# Welcome to the AI Agents' Crew wiki!
+# Welcome to Silicoinformatics AI Agents' Crew wiki!
 ## **_The Researcher and Editor Agents collaboratively worked on 23-AUG-2024. See below ..._**
 
  [2024-08-23 16:12:19][DEBUG]: == Working Agent: Sr. Research Assistant

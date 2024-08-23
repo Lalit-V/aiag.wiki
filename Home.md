@@ -16,3 +16,5 @@ These reasons are compelling and demonstrate the vast potential of collaborative
 [Read through further to understand the power of AI Agents in action](https://github.com/Lalit-V/aiag/wiki/AI-Agents)
 
 _**Interested in the agent code? [Checkout my Google Colab notebook!](https://github.com/Lalit-V/aiag/blob/main/aiagents.ipynb)**_
+> _**Note:**_ You would need your own Cohere chat API Key and Google Serper Dev API Key. Of course, you can use any other LLM Chat API Key that's support by Langchain. I have used Colab secrets for my keys; however, alternatively you can create .env file and store your API keys in it (in <key_name>=<API_Key pair format ... one line per pair> and then drag/drop .env file into your colab notebooks folder (on left hand side pane). See below. Enjoy!
+![image](https://github.com/user-attachments/assets/655ef293-5ea4-428e-b472-6469eddbb6a9)

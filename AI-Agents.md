@@ -75,13 +75,6 @@ _**Action Input**_: {'search_query': 'Latest advancements in AI agents technolog
 > Snippet: Advancing AI Agent technology relies heavily on collaboration across disciplines such as computer science, cognitive psychology, ethics, and data science. This ...
 ---
 
-
-
-
-
-
-
-
 _**Thought**_ Now that I have a basic understanding of the latest advancements in AI agent technology, I will search for the economic impacts of these advancements on the life sciences industry.
 
 _**Action**_ Search the internet
@@ -90,8 +83,8 @@ _**Action Input**_ {'search_query': 'Economic impacts of AI agents in life scien
 
 ## Observation 
 
-
-### Search results: Title: Economic potential of generative AI - McKinsey
+### Search results:
+> _**Title:**_ Economic potential of generative AI - McKinsey
 > _**Link:**_ https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier<br>
 > _**Snippet**_: Generative AI will have a significant impact across all industry sectors. Banking, high tech, and life sciences are among the industries that ...
 ---

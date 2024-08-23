@@ -2,7 +2,7 @@
 ![BrandLogo](https://github.com/user-attachments/assets/8bd4ce03-5d50-478b-b8e3-d078b4dbc9b9)  
 # **_Silicoinformatics_** Presents the Power of AI Agents Collaboratively Working for You!
 ### Expert <u>_Senior Research Assistant_</u> and <u>_Executive Technical Writer_</u> Team Welcomes You!
-_**Silicoinformatics**_ instructed us to conduct exhaustive research on the "State of the art advancements in the field of _AI Agent Technology_ and its application in the _Healthcare Industry_". We now present our magical **work **(that we collaboratively **performed in less 30 seconds**!)
+_**Silicoinformatics**_ instructed us to conduct exhaustive research on the "State of the art advancements in the field of _AI Agent Technology_ and its application in the _Healthcare Industry_". We now present our magical **work**(that we collaboratively **performed in less 30 seconds**!)
 # _**Executive Report: AI Agent Technology Advancements**_ 
 
 ## Summary: 
@@ -203,9 +203,9 @@ _**Action Input**_ {'search_query': 'Latest advancements in GPT-4o and Project A
 ## Observation 
 
 
-Search results: Title: Project Astra Vs GPT-4o: Explained! - PlayHT
-Link: https://play.ht/blog/project-astra-vs-gpt-4o/
-Snippet: Let's talk about Project Astra vs ChatGPT-4o. The TLDR; version. While both are mileposts in artificial intelligence advancements, and they have ...
+_**Search results:**_ Title: Project Astra Vs GPT-4o: Explained! - PlayHT  
+_**Link:**_ https://play.ht/blog/project-astra-vs-gpt-4o/  
+_**Snippet:**_ Let's talk about Project Astra vs ChatGPT-4o. The TLDR; version. While both are mileposts in artificial intelligence advancements, and they have ...
 ---
 > Title: Next-Gen AI: GPT-4o and Astra Shape Tomorrow - Launch Consulting
 > Link: https://www.launchconsulting.com/posts/next-gen-ai-gpt-4o-and-astra-shape-tomorrow
@@ -254,9 +254,9 @@ _**Action Input**_ {'search_query': 'benefits of AI agents in the healthcare ind
 ## Observation 
 
 
-Search results: Title: AI healthcare benefits | IBM
-Link: https://www.ibm.com/think/insights/ai-healthcare-benefits
-Snippet: AI is used in healthcare for everything from answering patient questions to assisting with surgeries and developing new pharmaceuticals.
+_**Search results:**_ Title: AI healthcare benefits | IBM  
+_**Link:**_ https://www.ibm.com/think/insights/ai-healthcare-benefits  
+_**Snippet:**_ AI is used in healthcare for everything from answering patient questions to assisting with surgeries and developing new pharmaceuticals.
 ---
 > Title: AI Agents in Healthcare: Enhancing Medical Services - SoluLab
 > Link: https://www.solulab.com/ai-agents-in-healthcare/
@@ -293,7 +293,10 @@ Snippet: AI is used in healthcare for everything from answering patient question
 
 
 _**Thought**_ I now know the final answer.
-Final Answer: ## Latest Advancements: GPT-4o and Project Astra
+
+# Final Answer:  
+
+## Latest Advancements: GPT-4o and Project Astra
 
 Google's Project Astra and OpenAI's GPT-4o are groundbreaking AI agent models that are transforming the way humans interact with technology. These advancements represent a significant leap forward in terms of speed and capabilities, blurring the lines between humans and machines.
 

@@ -202,8 +202,8 @@ _**Action Input**_ {'search_query': 'Latest advancements in GPT-4o and Project A
 
 ## Observation 
 
-
-_**Search results:**_ Title: Project Astra Vs GPT-4o: Explained! - PlayHT  
+### Search results:
+_**Title:**_  Project Astra Vs GPT-4o: Explained! - PlayHT  
 _**Link:**_ https://play.ht/blog/project-astra-vs-gpt-4o/  
 _**Snippet:**_ Let's talk about Project Astra vs ChatGPT-4o. The TLDR; version. While both are mileposts in artificial intelligence advancements, and they have ...
 ---
@@ -253,8 +253,9 @@ _**Action Input**_ {'search_query': 'benefits of AI agents in the healthcare ind
 
 ## Observation 
 
+### Search results:
 
-_**Search results:**_ Title: AI healthcare benefits | IBM  
+_**Title:**_ AI healthcare benefits | IBM  
 _**Link:**_ https://www.ibm.com/think/insights/ai-healthcare-benefits  
 _**Snippet:**_ AI is used in healthcare for everything from answering patient questions to assisting with surgeries and developing new pharmaceuticals.
 ---

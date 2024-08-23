@@ -63,10 +63,10 @@ Action: Search the internet
 
 Action Input: {'search_query': 'Economic impacts of AI agents in life sciences'}
 
-Observation 
+## Observation 
 
 
-Search results: Title: Economic potential of generative AI - McKinsey
+### Search results: Title: Economic potential of generative AI - McKinsey
 Link: https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier
 Snippet: Generative AI will have a significant impact across all industry sectors. Banking, high tech, and life sciences are among the industries that ...
 ---
@@ -110,7 +110,8 @@ Snippet: Generative AI will have a significant impact across all industry sector
 
 Thought: I will now analyze the observations and identify major trends, breakthroughs, and potential economic impacts on the life sciences industry.
 
-Final Answer: ## Latest Advancements and Trends in AI Agent Technology:
+# Final Answer: 
+## Latest Advancements and Trends in AI Agent Technology:
 - AI agents are no longer just digital assistants but catalysts for transformative change across industries.
 - The advancements in AI agents, including GPT-4o and Project Astra, represent a significant leap forward in terms of speed and capabilities.
 - AI agents are revolutionizing scientific research and technology, with potential applications in various fields such as life sciences, banking, and high tech.
@@ -128,7 +129,8 @@ Final Answer: ## Latest Advancements and Trends in AI Agent Technology:
 - While AI has boosted the economy, some argue that this impact may not be sustainable in the long term.
 
 > Finished chain.
- [2024-08-23 16:12:59][DEBUG]: == [Sr. Research Assistant] Task output: ## Latest Advancements and Trends in AI Agent Technology:
+ [2024-08-23 16:12:59][DEBUG]: == [Sr. Research Assistant] 
+ Task output: ## Latest Advancements and Trends in AI Agent Technology:
 - AI agents are no longer just digital assistants but catalysts for transformative change across industries.
 - The advancements in AI agents, including GPT-4o and Project Astra, represent a significant leap forward in terms of speed and capabilities.
 - AI agents are revolutionizing scientific research and technology, with potential applications in various fields such as life sciences, banking, and high tech.
@@ -164,7 +166,7 @@ Action Input: {
   "coworker": "Sr. Research Assistant"
 }
 
-Observation
+## Observation
 
 > Entering new CrewAgentExecutor chain...
 Thought: To provide an overview of the latest advancements in AI Agent technology and their benefits to the healthcare industry, I need to search for and analyze information on GPT-4o and Project Astra, as well as understand their potential economic impacts on healthcare.
@@ -173,7 +175,7 @@ Action: Search the internet
 
 Action Input: {'search_query': 'Latest advancements in GPT-4o and Project Astra'}
 
-Observation 
+## Observation 
 
 
 Search results: Title: Project Astra Vs GPT-4o: Explained! - PlayHT
@@ -224,7 +226,7 @@ Action: Search the internet
 
 Action Input: {'search_query': 'benefits of AI agents in the healthcare industry'}
 
-Observation 
+## Observation 
 
 
 Search results: Title: AI healthcare benefits | IBM
@@ -315,7 +317,9 @@ In summary, the latest advancements in AI agent technology, as exemplified by GP
 
 Thought: I now have a comprehensive overview of the latest AI Agent advancements and their potential impact on the healthcare industry. I can now structure an executive report with the provided insights. 
 
-Final Answer: # Executive Report: AI Agent Technology Advancements 
+# Final Answer: 
+
+# _**Executive Report: AI Agent Technology Advancements**_ 
 
 ## Summary: 
 AI Agent technology is undergoing a significant evolution, transforming industries and blurring the lines between humans and machines. The latest advancements, including Google's Project Astra and OpenAI's GPT-4o, offer increased speed and capabilities, with potential applications across various sectors, especially healthcare. These breakthroughs are catalysts for change, revolutionizing scientific research and content generation. The future of AI agents holds promise, particularly in enhancing diagnostic accuracy, improving patient engagement, and streamlining processes within the healthcare industry. 
@@ -353,7 +357,6 @@ The latest advancements in AI Agent technology, particularly in large language m
 --- 
 
 This executive report provides a concise overview of the most significant advancements in AI Agent technology and their potential impact on the healthcare industry. It highlights how AI is revolutionizing various sectors and how its economic implications are driving innovation and investment. With AI agents evolving rapidly, the healthcare industry can look forward to enhanced capabilities and improved patient outcomes.
-
 
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # Executive Report: AI Agent Technology Advancements 
